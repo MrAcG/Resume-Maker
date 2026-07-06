@@ -1,0 +1,33 @@
+# Secrets and API keys — never commit
+.env
+.env.*
+!.env.example
+
+# Personal resume content and generated output
+original resume.docx
+template.docx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
